@@ -1,0 +1,4 @@
+FEDF-PS26: Develop a peer review and collaboration platform for students
+​Create a web application that allows students to work together on projects, review each other's work, and provide constructive feedback. The platform should support collaboration tools and facilitate peer evaluation to enhance learning and project outcomes.
+​Admin (Teacher): Set up peer review assignments, monitor collaboration progress.
+​User (Student): Review peers' work, provide feedback, collaborate on projects.
